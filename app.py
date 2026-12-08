@@ -37,13 +37,13 @@ with col1:
     breath_sounds_decreased = st.selectbox("Decreased or Absent Breath Sounds", [0, 1], format_func=lambda x: "No" if x == 0 else "Yes")
     tachypnea = st.selectbox("Tachypnea", [0, 1], format_func=lambda x: "No" if x == 0 else "Yes")
     age_group = st.selectbox("Age group", [0, 1], format_func=lambda x: "1 month-3 years" if x == 0 else "3-16 years")
-    peak_temperature = st.number_input("Peak Temperature (°C)", min_value=34.0, max_value=43.0, value=38.5, step=0.1)
 
 with col2:
+    peak_temperature = st.number_input("Peak Temperature (°C)", min_value=34.0, max_value=43.0, value=38.5, step=0.1)
     wbc = st.number_input("WBC (x10^9/L)", min_value=0.1, max_value=100.0, value=10.0, step=0.1)
     ne_pct = st.number_input("Neutrophil Percentage (%)", min_value=0.0, max_value=100.0, value=60.0, step=0.1)
     esr = st.number_input("ESR (mm/h)", min_value=1.0, max_value=200.0, value=30.0, step=1.0)
-    crp = st.number_input("D_Dimer (mg/L)", min_value=0.1, max_value=500.0, value=20.0, step=0.1)
+    d_dimer = st.number_input("D_Dimer (mg/L)", min_value=0.1, max_value=500.0, value=20.0, step=0.1)
     igg = st.number_input("IgG (g/L)", min_value=0.1, max_value=100.0, value=10.0, step=0.1)
     cl = st.number_input("Chloride (mmol/L)", min_value=70.0, max_value=200.0, value=105.0, step=0.1)
 
