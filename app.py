@@ -75,9 +75,9 @@ if st.button("Predict PB probability", type="primary"):
     st.markdown("### Prediction result")
     st.metric(label="Predicted probability of PB", value=f"{prob:.2%}")
 
-    if prob < 0.15:
+    if prob < 0.39:
         st.success(f"**Low risk** (probability = {prob:.1%}). Routine outpatient monitoring; bronchoscopy generally not indicated.")
-    elif prob < 0.40:
+    elif prob < 0.539:
         st.warning(f"**Intermediate risk** (probability = {prob:.1%}). Close inpatient observation; consider bronchoscopy if clinically indicated.")
     else:
         st.error(f"**High risk** (probability = {prob:.1%}). Early bronchoscopy and intensive management recommended.")
